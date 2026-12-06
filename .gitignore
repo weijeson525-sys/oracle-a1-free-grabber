@@ -1,0 +1,21 @@
+# Oracle grabber runtime state — never commit.
+grab_state.json
+grab_state.json.bak
+grab_state.json.bak-*
+grab_success.json
+grab_success.json.bak
+grab_done.json
+grab.log
+grab.out
+grab.lock
+grab_metrics.jsonl
+preflight_cache.json
+preflight_cache.json.bak
+# Generated SSH key pair (no passphrase) — never commit.
+engine_ssh
+engine_ssh.pub
+# Python bytecode / caches.
+__pycache__/
+*.pyc
+# Local OCI config and API keys — never commit.
+*.pem
